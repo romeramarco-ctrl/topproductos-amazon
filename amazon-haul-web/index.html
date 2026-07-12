@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amazon Haul | Best Sellers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="amazon-header">
+        <div class="brand">
+          <div class="brand-mark">A</div>
+          <div>
+            <div class="brand-name">Amazon Haul</div>
+            <div class="brand-sub">Top products this week</div>
+          </div>
+        </div>
+
+        <div class="header-search">
+          <input id="search" type="text" placeholder="Search best sellers, gadgets and home essentials" />
+          <button id="search-btn" type="button">🔍</button>
+        </div>
+
+        <div class="header-actions">
+          <a href="#returns-info">Returns</a>
+          <a href="#prime-info">Prime</a>
+          <a href="#products">Shop now</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero-banner">
+          <div class="hero-copy">
+            <p class="eyebrow">Top-rated • Fast delivery • Great value</p>
+            <h1>Discover the best-selling Amazon products people are buying this week.</h1>
+            <p>Browse trusted essentials, smart gadgets and home favorites that lead to direct Amazon purchase links.</p>
+            <div class="hero-actions">
+              <a href="#products" class="btn btn-primary">Shop best sellers</a>
+              <a href="#deals" class="btn btn-secondary">See featured picks</a>
+            </div>
+          </div>
+
+          <div class="hero-card">
+            <span class="chip">Featured deal</span>
+            <h3>Smart home essentials</h3>
+            <p>Save on everyday favorites with fast delivery.</p>
+            <strong>$29.99</strong>
+          </div>
+        </section>
+
+        <section class="section-title" id="deals">
+          <div>
+            <p class="eyebrow">Curated picks</p>
+            <h2>Most popular products</h2>
+          </div>
+          <a href="#products">See more</a>
+        </section>
+
+        <div class="category-bar">
+          <button class="cat-btn active" data-category="all" type="button">All</button>
+          <button class="cat-btn" data-category="electronics" type="button">Electronics</button>
+          <button class="cat-btn" data-category="home" type="button">Home</button>
+          <button class="cat-btn" data-category="wellness" type="button">Wellness</button>
+        </div>
+
+        <section id="products" class="product-grid"></section>
+
+        <section class="info-grid">
+          <div id="returns-info" class="info-card">
+            <h3>Easy returns</h3>
+            <p>Simple returns and secure shopping for every featured product.</p>
+          </div>
+          <div id="prime-info" class="info-card">
+            <h3>Prime perks</h3>
+            <p>Fast delivery, exclusive discounts, and trusted service from Amazon.</p>
+          </div>
+        </section>
+
+        <section class="mini-strip">
+          <div>⚡ Fast delivery</div>
+          <div>⭐ Top-rated picks</div>
+          <div>🛍️ Direct Amazon checkout</div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>Amazon Haul promotes the best-selling Amazon products through direct links to buy.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
